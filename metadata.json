@@ -1,0 +1,5 @@
+
+{
+  "name": "Production Yield Tracker",
+  "description": "An Excel-like web application to track production volume, defective volume, and defect types, with automatic calculation of yield and defect rates."
+}
